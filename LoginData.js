@@ -1,5 +1,5 @@
 module.exports = {
-   login: '*YOUR EMAIL*', // like --  login: 'exampleMail@gmail.com'
-   password: '*YOUR PASSWORD*' //liki -- password: 'qwerty12345'
+   login: '*mandraman@verizon.net*', // like --  login: 'exampleMail@gmail.com'
+   password: '*Bogucka1!*' //liki -- password: 'qwerty12345'
 }
 
